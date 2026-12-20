@@ -4,7 +4,7 @@ Collects hourly Air Quality Health Index readings for Toronto
 from Environment and Climate Change Canada.
 
 ## Question
-Is Toronto's air worse at rush hour?
+Does Toronto's official air quality number hide worse air in some neighbourhoods?
 
 ## How to run
 1. Install pandas: `python3 -m pip install pandas`
