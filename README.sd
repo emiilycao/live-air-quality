@@ -1,0 +1,14 @@
+# Live Toronto Air Quality Tracker
+
+Collects hourly Air Quality Health Index readings for Toronto
+from Environment and Climate Change Canada.
+
+## Question
+Is Toronto's air worse at rush hour?
+
+## How to run
+1. Install pandas: `python3 -m pip install pandas`
+2. Run: `python3 live.py`
+
+## Findings
+Data collection started December 2026. Results coming soon.
