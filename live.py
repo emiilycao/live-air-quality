@@ -1,5 +1,13 @@
+import os
+import socket
 import time
 import pandas as pd
+
+# Save files in this script's own folder
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
+
+# Give up on a download after 60 seconds instead of waiting forever
+socket.setdefaulttimeout(60)
 
 url = ("https://api.weather.gc.ca/collections/aqhi-observations-realtime/items"
        "?f=csv&lang=en&latest=true&limit=500")
@@ -21,6 +29,8 @@ while True:
         worst = areas.loc[areas["aqhi"].idxmax()]
         gap = worst["aqhi"] - city
         print(f"Worst area: {worst['location_name_en']}, {gap:.2f} above the city number")
+        wait = 15 * 60
     except Exception as error:
-        print("Will try again:", error)
-    time.sleep(15 * 60)
+        print(time.strftime("%H:%M"), "Will try again in 1 minute:", error)
+        wait = 60
+    time.sleep(wait)
