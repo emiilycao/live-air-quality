@@ -282,3 +282,7 @@
 -79.56589,43.71823,AQ_OBS-FCKTB-20261229080000,AQHI-Observation,original,Toronto West,Toronto Ouest,FCKTB,2026-12-29T08:00:00Z,3:00 AM EST Tuesday 29 December 2026,3h00 AM HNE mardi 29 décembre 2026,1.75,,,True
 -79.2308334,43.7558333,AQ_OBS-FDQBU-20261229090000,AQHI-Observation,original,Toronto East,Toronto Est,FDQBU,2026-12-29T09:00:00Z,4:00 AM EST Tuesday 29 December 2026,4h00 AM HNE mardi 29 décembre 2026,1.65,,,True
 -79.41026,43.76205,AQ_OBS-FDQBX-20261229090000,AQHI-Observation,original,Toronto North,Toronto Nord,FDQBX,2026-12-29T09:00:00Z,4:00 AM EST Tuesday 29 December 2026,4h00 AM HNE mardi 29 décembre 2026,1.58,,,True
+-79.2308334,43.7558333,AQ_OBS-FDQBU-20261229170000,AQHI-Observation,original,Toronto East,Toronto Est,FDQBU,2026-12-29T17:00:00Z,12:00 PM EST Tuesday 29 December 2026,12h00 PM HNE mardi 29 décembre 2026,2.04,,,True
+-79.56589,43.71823,AQ_OBS-FCKTB-20261229170000,AQHI-Observation,original,Toronto West,Toronto Ouest,FCKTB,2026-12-29T17:00:00Z,12:00 PM EST Tuesday 29 December 2026,12h00 PM HNE mardi 29 décembre 2026,2.18,,,True
+-79.41026,43.76205,AQ_OBS-FDQBX-20261229170000,AQHI-Observation,original,Toronto North,Toronto Nord,FDQBX,2026-12-29T17:00:00Z,12:00 PM EST Tuesday 29 December 2026,12h00 PM HNE mardi 29 décembre 2026,1.93,,,True
+-79.3733333333333,43.7416666666667,AQ_OBS-FEUZB-20261229170000,AQHI-Observation,original,Toronto,Toronto,FEUZB,2026-12-29T17:00:00Z,12:00 PM EST Tuesday 29 December 2026,12h00 PM HNE mardi 29 décembre 2026,2.05,,,True
