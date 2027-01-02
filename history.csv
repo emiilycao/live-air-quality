@@ -341,3 +341,8 @@
 -79.41026,43.76205,AQ_OBS-FDQBX-20270101230000,AQHI-Observation,original,Toronto North,Toronto Nord,FDQBX,2027-01-01T23:00:00Z,6:00 PM EST Friday  1 January 2027,6h00 PM HNE vendredi  1 janvier 2027,2.38,,,True
 -79.2308334,43.7558333,AQ_OBS-FDQBU-20270101230000,AQHI-Observation,original,Toronto East,Toronto Est,FDQBU,2027-01-01T23:00:00Z,6:00 PM EST Friday  1 January 2027,6h00 PM HNE vendredi  1 janvier 2027,2.51,,,True
 -79.3733333333333,43.7416666666667,AQ_OBS-FEUZB-20270101230000,AQHI-Observation,original,Toronto,Toronto,FEUZB,2027-01-01T23:00:00Z,6:00 PM EST Friday  1 January 2027,6h00 PM HNE vendredi  1 janvier 2027,2.5,,,True
+-79.3733333333333,43.7416666666667,AQ_OBS-FEUZB-20270102050000,AQHI-Observation,original,Toronto,Toronto,FEUZB,2027-01-02T05:00:00Z,12:00 AM EST Saturday  2 January 2027,12h00 AM HNE samedi  2 janvier 2027,2.4,,,True
+-79.3969444,43.6758333,AQ_OBS-FCWYG-20270102050000,AQHI-Observation,original,Toronto Downtown,centre-ville de Toronto,FCWYG,2027-01-02T05:00:00Z,12:00 AM EST Saturday  2 January 2027,12h00 AM HNE samedi  2 janvier 2027,2.52,,,True
+-79.2308334,43.7558333,AQ_OBS-FDQBU-20270102050000,AQHI-Observation,original,Toronto East,Toronto Est,FDQBU,2027-01-02T05:00:00Z,12:00 AM EST Saturday  2 January 2027,12h00 AM HNE samedi  2 janvier 2027,2.33,,,True
+-79.41026,43.76205,AQ_OBS-FDQBX-20270102050000,AQHI-Observation,original,Toronto North,Toronto Nord,FDQBX,2027-01-02T05:00:00Z,12:00 AM EST Saturday  2 January 2027,12h00 AM HNE samedi  2 janvier 2027,2.16,,,True
+-79.56589,43.71823,AQ_OBS-FCKTB-20270102050000,AQHI-Observation,original,Toronto West,Toronto Ouest,FCKTB,2027-01-02T05:00:00Z,12:00 AM EST Saturday  2 January 2027,12h00 AM HNE samedi  2 janvier 2027,2.57,,,True
